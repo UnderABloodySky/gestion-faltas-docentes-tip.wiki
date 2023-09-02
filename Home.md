@@ -15,14 +15,20 @@ La wiki procura ser la documentación de `gestion-faltas-docentes-tip` en el con
 ### Conociendo al Cliente
  
 La aplicación se hace para ser utilizada por Personal de la **Escuela Secundaria de Educación Técnica ESETUNQ**, tanto `Docente` como `No docente`: `Coordinadores`, `Administrativo` y `Directivo`.
- 
+En el año 2013, el Ministerio de Educación de la Nación presentó un Convenio Marco a través del cual convocaba a Universidades Nacionales para crear conjuntamente escuelas secundarias. Originalmente, aceptaron ser de la partida las universidades nacionales de San Martín, Avellaneda y Quilmes, entre otras. Esto dio como resultado a la Escuela de Educación Secundaria de Educación Técnica de la Universidad Nacional de Quilmes (ESET-UNQ) es una escuela pública y gratuita, que depende de la Universidad.
 
+El horario escolar de jornada extendida es de 8.30 a 17.30 horas, con puertas abiertas a partir de las 8 horas. 
+
+Los sábados, además, entre las 13 y las 17 horas, funcionan los "Talleres de los sábados" dependiente de la escuela. Allí se reúnen jóvenes de 11 a 18 años (sean o no alumnos de la escuela UNQ) para realizar diversos talleres recreativos, deportivos y artísticos.
+
+ 
 ### Conociendo el problema
 
 La aplicación se intenta resolver la Gestión de Faltas del Personal Docente y no docente para la **Escuela Secundaria de Educación Técnica ESETUNQ**, escuela secundaria pre-universitaria Técnica nucleada por la Universidad Nacional de Quilmes, aplazada en la localidad de Ezpeleta, bajo el Proyecto de Nuevas Escuelas, originado por el Ministerio de Educación.
 En la actualidad, cuando un trabajador de la mencionada escuela debe faltar debe enviar un email a 3 correos: Secretaria, Dirección, RRHH. Esto dispara un flow de trabajo poco grato con el Personal:
 
-1. El personal Administrativo, _a.k.a_ `Secretaria`, es la que se encarga de recibir los avisos de `Faltas`. Esta a la espera de que lleguen nuevos e-mails de `Docentes` pidiendo algún tipo de `Licencia` (Hay `Licencias Cortas` y `Licencias Largas`). Los `Docentes` pueden ser *Profesores* o *Ayudantes de Practicas* (indistintos para los fines de este proyecto). Cada `Falta esta asociada a un `Articulo`. Se conoce como `Articulo` a la razón de la `Falta`. Los posibles `Artículos` para `Licencias Cortas` son:
+1. El personal Administrativo, _a.k.a_ `Secretaria`, es la que se encarga de recibir los avisos de `Faltas`. Esta a la espera de que lleguen nuevos e-mails de `Docentes` pidiendo algún tipo de `Licencia` (Hay `Licencias Cortas` y `Licencias Largas`). Los `Docentes` pueden ser *Profesores* o *Ayudantes de Practicas* (indistintos para los fines de este proyecto). Cada `Falta` esta asociada a un `Articulo`. Se conoce como `Articulo` a la razón de la `Falta`. Los posibles `Artículos` para `Licencias Cortas` son:
+
 - `Particular` (Este tipo de `Falta` se puede tomar de `Forma Completa` - afecta a toda la jornada - o `Media Falta` - afecta media jornada)
 - `Causa de Fuerza Mayor`
 - `Día de estudio`
