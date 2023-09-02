@@ -180,3 +180,35 @@ La app se divide en tres repositorios fundamentales:
 ## AGILE:
 
 - [backlog](https://trello.com/b/pwjSP0qb/tip-2023-s2-gestion-de-faltas-docentes)
+
+
+#Entregas:
+
+##PoC
+
+FALTA DESCRIPCIÓN
+
+##Entrega 1
+
+FALTA DESCRIPCIÓN
+
+
+##Entrega 2
+
+_Coming soom_
+
+##Entrega 3
+
+_Coming soom_
+
+
+##Entrega 4
+
+_Coming soom_
+
+
+##Entrega Final
+
+_Coming soom_
+
+_Si llegamos acá nos recibimos x.X_
