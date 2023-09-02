@@ -1,6 +1,7 @@
 # Bienvenidxs a la wiki de ciriaqui!
 
-_Trabajo de Inserción Profesional UNQ **2023s**2 - Gestión de faltas docentes para la Escuela **Secundaria de Educación Técnica ESETUNQ**_
+
+_Trabajo de Inserción Profesional - UNQ_ **2023s**2 - Gestión de faltas docentes para la Escuela **Secundaria de Educación Técnica ESETUNQ**_
 
 
 ## Introducción
@@ -8,43 +9,50 @@ _Trabajo de Inserción Profesional UNQ **2023s**2 - Gestión de faltas docentes 
 
 ### Presentación:
 
-La wiki procura ser la documentación de `gestion-faltas-docentes-tip` en el contexto del Proyecto Final para el `Trabajo de Inserción Profesional` de la Tecnicatura Universitaria en Programación Informática de la Universidad Nacional de Quilmes, a cargo`Federico Cameriere` y `Horacio Valenzuela`.
+La wiki procura ser la documentación de `gestion-faltas-docentes-tip` en el contexto del Proyecto Final para el `Trabajo de Inserción Profesional` de la Tecnicatura Universitaria en Programación Informática de la Universidad Nacional de Quilmes, a cargo de *Federico Cameriere* y *Horacio E. Valenzuela*.
 
 
 ### Conociendo al Cliente
  
-La aplicación se hace para ser utilizada por Personal Docente, No docente, administrativo y Directivo de la **Escuela Secundaria de Educación Técnica ESETUNQ**
+La aplicación se hace para ser utilizada por Personal de la **Escuela Secundaria de Educación Técnica ESETUNQ**, tanto `Docente` como `No docente`: `Coordinadores`, `Administrativo` y `Directivo`.
+ 
 
 ### Conociendo el problema
 
-La aplicación se intenta resolver la gestión de faltas de personal docente y no docente para la **Escuela Secundaria de Educación Técnica ESETUNQ**, escuela secundaria pre-universitaria Técnica nucleada por la Universidad Nacional de Quilmes, aplazada en la localidad de Ezpeleta, bajo el Proyecto de Nuevas Escuelas, originado por el Ministerio de Educación.
+La aplicación se intenta resolver la Gestión de Faltas del Personal Docente y no docente para la **Escuela Secundaria de Educación Técnica ESETUNQ**, escuela secundaria pre-universitaria Técnica nucleada por la Universidad Nacional de Quilmes, aplazada en la localidad de Ezpeleta, bajo el Proyecto de Nuevas Escuelas, originado por el Ministerio de Educación.
 En la actualidad, cuando un trabajador de la mencionada escuela debe faltar debe enviar un email a 3 correos: Secretaria, Dirección, RRHH. Esto dispara un flow de trabajo poco grato con el Personal:
 
-1. La gente de Secretaria esta a la espera de que lleguen nuevos emails de Docentes pidiendo algún tipo de Licencia (Hay *Licencias Cortas* y *Licencias Largas*). Los docentes pueden ser *Profesores* o *Ayudantes de Practicas* (indistintos para los fines del proyecto). Cada licencia esta asociada a un *Articulo*. Se conoce como *Articulo* a la razón de la falta. Los posibles Artículos para *Licencias Cortas* son:
-- Particular (Este tipo de falta se puede tomar de *Forma Completa* - afecta todo la jornada - o *Media Falta* - afecta media jornada)
-- Causa de Fuerza Mayor
-- Día de estudio
-- Examen 
-- Maternidad (solo mujeres)
-- Licencia excepcional
-- Mudanza
-- Cuidado Familiar Enfermx
-- Hijx con discapacidad
+1. El personal Administrativo, _a.k.a_ `Secretaria`, es la que se encarga de recibir los avisos de `Faltas`. Esta a la espera de que lleguen nuevos e-mails de `Docentes` pidiendo algún tipo de `Licencia` (Hay `Licencias Cortas` y `Licencias Largas`). Los `Docentes` pueden ser *Profesores* o *Ayudantes de Practicas* (indistintos para los fines de este proyecto). Cada `Falta esta asociada a un `Articulo`. Se conoce como `Articulo` a la razón de la `Falta`. Los posibles `Artículos` para `Licencias Cortas` son:
+- `Particular` (Este tipo de `Falta` se puede tomar de `Forma Completa` - afecta a toda la jornada - o `Media Falta` - afecta media jornada)
+- `Causa de Fuerza Mayor`
+- `Día de estudio`
+- `Examen` 
+- `Maternidad` (solo disponible para mujeres)
+- `Licencia excepcional`
+- `Mudanza`
+- `Cuidado Familiar Enfermx`
+- `Hijx con discapacidad`
 
-*Nota:* Las *Licencias Largas* quedan exentas de los alcances de este trabajo o por lo menos, se estima que así sea.
+*Nota:* Las `Licencias Largas` quedan exentas de los alcances de este trabajo o por lo menos, se estima que así sea.
 
-2. Si llega algún email de que algún *Docente* no puede ir, el personal administrativo releva esta información a mano en una planilla de Excel. Para que ver a que Cursos (de 1ro a 7mo) afecta, debe buscar (a mano) las Materias que da es@ Profesor@ en una planilla dada (Excel no permite la "unión" de tablas). Esta información se debe poder trackear     
+2. Si llega algún email de que algún `Docente` no puede ir `Secretaria` releva esta información a mano en una planilla de Excel. Para ver a que Cursos (de 1ro a 7mo) afecta dicha `Falta` se debe buscar a mano las `Materias` que da ese `Docente` en una planilla de gran tamaño (Excel obviamente no permite la "unión" de tablas) y esa comprobación se lleva a cabo de forma _"artesanal"_.      
+
+*Nota:* Las `Materias` pueden ser de Ciclo Básico o Ciclo Superior, teniendo ambos Ciclos distintos horarios. 
  
-3. Lxs coordinadores quedan atentxs a la misma planilla de Excel. Cuando se percatan del relevamiento de la falta de un *Docente*, verifican si su acompañante pedagógico (el *Ayudantes de Practicas* el *Profesor*)va a asistir o no.Si asiste, nada cambia, sí no asiste se busca alguna forma de resolver esto (enrocando horarios con otrx *Docente*, haciendo que lxs estudiantes se vayan a su casa sí no tienen clases luego o si algún adulto responsable debe de cuidarlxs) 
+3. Lxs `Coordinadores` quedan atentxs a la misma planilla de Excel. Cuando se percatan del relevamiento de la falta de un *Docente*, verifican si su acompañante pedagógico (el *Ayudantes de Practicas* el *Profesor*) va a asistir o no. Si este asiste, nada cambia, sí no asiste se busca alguna forma de resolver esto (enrocando horarios con otrx *Docente*, haciendo que lxs estudiantes se vayan a su casa sí no tienen clases luego o si algún adulto responsable debe de cuidarlxs) 
 
-*Nota:* 
-### Repositorios:
-La app se divide en tres repositorios fundamentales:
+*Nota:* Lxs estudiantes quedan exentos definitivamente del problema a resolver y no se modelan ni se contempla que accedan a la información. Esta es una aplicación pensada por y para trabajadores de la ESETUNQ, exclusivamente.
 
-- [back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
-- [mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-mobile)
-- [web](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-web)
+4. El personal directivo, _a.k.a._ `Dirección` también queda a la espera de dicha información para estar al tanto ante cualquier eventual contingencia. 
 
-### AGILE:
+5. Sí algún `Docente` no va a faltar pero por alguna circunstancia llega tarde, no se produce una `Falta` pero la `Demora` debe comunicarse, no a `Secretaria` sino a `Coordinadores` y elllxs deberán resolver que hacer con eso.    
 
-- [backlog](https://trello.com/b/pwjSP0qb/tip-2023-s2-gestion-de-faltas-docentes)
+
+### Limitaciones:
+
+- Una vez que `Secretaria` recibe un email debe chequear *a mano* que Materias puede afectar potencialmente la Falta.
+- Las `Materias` que da esta en otra planilla y estas obviamente no se puede contrastar
+- El sistema actual solo permite que las `Faltas` que se comunican sea para la semana presente, dado que la planilla contempla de lunes a viernes, exclusivamente en el transcurso de la semana actual. Si algún `Docente` avisa que va a faltar con un tiempo mayor a una semana, `Secretaria` debe recordar y gestionarse, lo cual es propenso a errores humanos.(_Maldita seas, capa 8_)
+- Algunos emails no llegan, no se envían, no se leen a tiempo (_Maldita seas, capa 8_ *x2*)
+
+
