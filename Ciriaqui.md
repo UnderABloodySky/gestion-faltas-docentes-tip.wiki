@@ -18,6 +18,30 @@ FALTA TABLA CON IMAGEN DE SPRING BOOT, KOTLIN, REACTJS, NEXT y POSTGRESQL
 
 FALTA TABLA CON JUNIT5, CircleCI, SonarCLOUD, Swagger,DONDE DEPLOYEMOS BACK, FRONT Y MOBILE. 
 
+### UMLS, casos de uso, MER y otros demonios
+
+##Arquitectura
+
+FALTA
+
+
+##UML
+
+FALTA
+
+
+##Casos de USO
+FALTA
+
+FALTA
+
+
+##MER
+
+FALTA
+
+
+
 
 ## Repositorios:
 
