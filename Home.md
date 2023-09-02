@@ -11,6 +11,9 @@ _Trabajo de Inserción Profesional - UNQ_ **2023s2** - Gestión de faltas docent
 
 La wiki procura ser la documentación de `gestion-faltas-docentes-tip` en el contexto del Proyecto Final para el `Trabajo de Inserción Profesional` de la Tecnicatura Universitaria en Programación Informática de la Universidad Nacional de Quilmes, a cargo de *Federico Cameriere* y *Horacio E. Valenzuela*.
 
+### Conociendonos
+
+FALTA FOTO Y BREVE TEXTO NUESTRO
 
 ### Conociendo al Cliente
  
