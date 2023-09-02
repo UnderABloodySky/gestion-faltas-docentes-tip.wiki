@@ -1,7 +1,7 @@
 # Bienvenidxs a la wiki de ciriaqui!
 
 
-_Trabajo de Inserción Profesional - UNQ_ **2023s**2 - Gestión de faltas docentes para la Escuela **Secundaria de Educación Técnica ESETUNQ**_
+_Trabajo de Inserción Profesional - UNQ_ **2023s2** - Gestión de faltas docentes para la Escuela **Secundaria de Educación Técnica ESETUNQ**_
 
 
 ## Introducción
