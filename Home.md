@@ -67,7 +67,8 @@ En la actualidad, cuando un trabajador de la mencionada escuela debe faltar debe
 
 # Propósito
 
-Con el presente proyecto nos proponemos darle una solución a esta problemática, dando realmente una solución tecnológica a un problema concreto; proveyendo un servidor, con dos capas de presentación reales, a la cual el personal Docente y no Docente puedan conectarse desde sus computadoras o teléfonos celulares.
+Con el presente proyecto nos proponemos darle una solución a esta problemática, dando realmente una solución tecnológica a un problema concreto; proveyendo un servidor, con dos capas de presentación reales, a la cual el personal Docente y no Docente puedan conectarse desde sus computadoras o teléfonos celulares. 
+FALTA
 
 # Ciriaqui
 
