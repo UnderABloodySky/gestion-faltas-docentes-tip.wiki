@@ -66,28 +66,28 @@ En la actualidad, cuando un trabajador de la mencionada escuela debe faltar debe
 
 Con el presente proyecto nos proponemos darle una solución a esta problemática, dando realmente una solución tecnológica a un problema concreto; proveyendo un servidor, con dos capas de presentación reales, a la cual el personal Docente y no Docente puedan conectarse desde sus computadoras o teléfonos celulares.
 
-## Ciriaqui
+# Ciriaqui
 
 FALTA LOGO
 
 Nuestra aplicación fue bautizada como Ciriaqui, adquiere su nombre de **Ciri**aco Cutriño, un personaje de la primer parte del siglo XIX, alcalde de Quilmes en 1926, reconocido por, entre otras cosas, la **GRAN** mayoría negativas, por su participación en la Batalla de Caseros donde  jugo un papel definitivo manteniendo la llegada de mensajes al frente, y de **Quil**mes.  
 
 
-### Tecnologías utilizadas
-
-FALTA TABLA CON IMAGEN DE SPRING BOOT, KOTLIN, REACTJS, NEXT y POSTGRESQL
-
-
-### Integraciones
-
-FALTA TABLA CON JUNIT5, CircleCI, SonarCLOUD, Swagger,DONDE DEPLOYEMOS BACK, FRONT Y MOBILE. 
-
-### UMLS, casos de uso, MER y otros demonios
-
 ##Arquitectura
 
 FALTA
 
+
+## Tecnologías utilizadas
+
+FALTA TABLA CON IMAGEN DE SPRING BOOT, KOTLIN, REACTJS, NEXT y POSTGRESQL
+
+
+## Integraciones
+
+FALTA TABLA CON JUNIT5, CircleCI, SonarCLOUD, Swagger,DONDE DEPLOYEMOS BACK, FRONT Y MOBILE. 
+
+### UMLS, casos de uso, MER y otros demonios
 
 ##UML
 
