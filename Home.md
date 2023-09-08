@@ -90,29 +90,34 @@ FALTA
 ## Tecnologías utilizadas
 
 -**Back-end:**
-![Foto kotlin](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/kotlin.jpg)
-![Foto spring boot](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/spring-boot.jpg)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/kotlin.jpg" alt="Foto kotlin" width="200" height="200"/>
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/spring-boot.jpg" alt="Foto spring boot" width="200" height="200"/>
+
 
 -**Persistencia con:**
-![Foto postgres](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/postgresql.png)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/postgresql.png" alt="Persistencia" width="200" height="200"/>
+
 
 -**Testeado con:**
-![Foto junit](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/JUnit_5_Banner.png)
-![Foto postman](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/pngwing.com(8).png)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/JUnit_5_Banner.png" alt="JUnit" width="200" height="200"/>
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/pngwing.com(8).png" alt="postman" width="200" height="200"/>
+
 
 -**Integración continua:**
-![Foto circleci](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/circleci.png)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/circleci.png" alt="circleci" width="200" height="200"/>
+
 
 -**Documentación y buenas prácticas:**
-![Foto swagger](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/swagger.png)
-![Foto sonarcloud](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/SonarCloud%20Wordmark.png)
+
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/swagger.png" alt="swagger" width="200" height="200"/>
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/SonarCloud%20Wordmark.png" alt="sonarcloud" width="200" height="200"/>
 
 -**Vistas y esas cosas:**
-![Foto react](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react.png)
-![Foto react-native](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/react-native.png)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react.png" alt="react" width="200" height="200"/>
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/react-native.png" alt="react-native" width="200" height="200"/>
 
 -**Otras tecnologías, deployment (_próximamente_) y bla:**
-![Foto docker](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/docker.png)
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/docker.png" alt="docker" width="200" height="200"/>
 
 
 ### UMLS, casos de uso, MER y otros demonios
