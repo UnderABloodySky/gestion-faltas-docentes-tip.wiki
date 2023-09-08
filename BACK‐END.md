@@ -9,6 +9,7 @@ Como fue mencionado anteriormente, dado el planteamiento del problema, el back-e
 ### ### Pre-requisitos 📋
 
 _Las *cosas* que necesitas para instalar el software:_
+- git 2.25.1
 - Java JDK 17.0.8.1
 - Gradle 8.3
 - spring-boot 3.1.3
