@@ -101,7 +101,7 @@ FALTA
 ![Foto postman](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/pngwing.com(8).png)
 
 -**Integración continua:**
-![Foto circleci](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/circleci.jpg)
+![Foto circleci](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/circleci.png)
 
 -**Documentación y buenas prácticas:**
 ![Foto swagger](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/swagger.jpg)
