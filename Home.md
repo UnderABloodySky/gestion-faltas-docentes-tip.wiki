@@ -71,15 +71,16 @@ En la actualidad, cuando un trabajador de la mencionada escuela debe faltar debe
 
 # Propósito
 
-Con el presente proyecto nos proponemos darle una solución a esta problemática, dando realmente una solución tecnológica a un problema concreto; proveyendo un servidor, con dos capas de presentación reales, a la cual el personal Docente y no Docente puedan conectarse desde sus computadoras o teléfonos celulares. 
-FALTA
+Con el presente proyecto nos proponemos darle una solución a esta problemática, dando realmente una solución tecnológica a un problema concreto; proveyendo un servidor, con dos capas de presentaciones, a la cual el personal Docente y no Docente puedan conectarse desde sus computadoras o teléfonos celulares. _El presente software representa una manera amigable para con el usuario de servir de asistencia al proceso de gestión de faltas Docentes. Su función principal es la de aportar una interfaz sencilla, minimalísta e intuitiva que permita  la fácil gestión, creación y administración de faltas para la pronto (y sobre todo, automática) resolución de conflictos por factores humanos. El objetivo del presente trabajo de inserción profesional es integrar los conceptos vistos desarrollados  transversalmente a los conocimientos, prácticas y habilidades propias de la informática y la programación adquiridas en todas las materias de la carrera._
+
 
 # Ciriaqui
 
-FALTA LOGO
+[!Logo ciriaqui](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/logo.png)
 
-Nuestra aplicación fue bautizada como Ciriaqui, adquiere su nombre de **Ciri**aco Cutriño, un personaje de la primer parte del siglo XIX, alcalde de Quilmes en 1926, reconocido por, entre otras cosas, la **GRAN** mayoría negativas, por su participación en la Batalla de Caseros donde  jugo un papel definitivo manteniendo la llegada de mensajes al frente, y de **Quil**mes.  
+Nuestra aplicación fue bautizada como **Ciriaqui**, adquiere su nombre de **Ciri**aco Cutriño, un personaje de la primera parte del siglo XIX, alcalde de Quilmes en 1926, reconocido por, entre otras cosas, la **GRAN** mayoría negativas, por su participación en la Batalla de Caseros donde  jugo un papel definitivo manteniendo la llegada de mensajes al frente, y de **Quil**mes.  
 
+[!Foto Ciriaco Cutriño](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/cutriño.img)
 
 ##Arquitectura
 
