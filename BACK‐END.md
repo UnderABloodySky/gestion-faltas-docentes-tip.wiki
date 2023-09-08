@@ -1,12 +1,12 @@
-#BACK-END
+# BACK-END
 
 Como fue mencionado anteriormente, dado el planteamiento del problema, el back-end fue decidido ser desarrolado en Kotlin y Spring-boot
 
-### PASOS A SEGUIR
+# PASOS A SEGUIR
 
 ##Instalación
 
-# Pre-requisitos 📋
+### Pre-requisitos 📋
 
 _Las *cosas* que necesitas para instalar el software:_
 - Java JDK 17.0.8.1
@@ -15,12 +15,12 @@ _Las *cosas* que necesitas para instalar el software:_
 - PostgreSQL 12.16 
  
 
+###Deploy- En 
 
-##Deploy
 ```
 git clone https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back
 cd gestion-faltas-docentes-tip-back
 
-sudo ./gradle build
+sudo gradle build
 sudo ./gradlew bootRun
 ```
