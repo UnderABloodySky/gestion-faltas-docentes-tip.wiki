@@ -187,9 +187,9 @@ _Si llegamos acá nos recibimos x.X_
 
 _Estas instrucciones te permitirán obtener una copia del proyecto en funcionamiento en tu máquina local. Empecemos por clonar los repositorios.
 
-[Enlace al repositorio back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
-[Enlace al repositorio front-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front)
-[Enlace al repositorio mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-mobile)
+![Enlace al repositorio back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
+![Enlace al repositorio front-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-web)
+![Enlace al repositorio mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-mobile)
 
 ```
 git clone https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-url
