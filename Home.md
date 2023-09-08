@@ -104,12 +104,12 @@ FALTA
 ![Foto circleci](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/circleci.png)
 
 -**Documentación y buenas prácticas:**
-![Foto swagger](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/swagger.jpg)
-![Foto sonarcloud](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/sonarcloud.jpg)
+![Foto swagger](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/swagger.png)
+![Foto sonarcloud](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/SonarCloud%20Wordmark.png)
 
 -**Vistas y esas cosas:**
-![Foto react](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react.jpg)
-![Foto react-native](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react-native.jpg)
+![Foto react](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react.png)
+![Foto react-native](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/react-native.png)
 
 -**Otras tecnologías, deployment (_próximamente_) y bla:**
 ![Foto docker](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/docker.png)
