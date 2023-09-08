@@ -13,7 +13,7 @@ La wiki procura ser la documentación de `gestion-faltas-docentes-tip` en el con
 
 ### Conociendonos
 
-| Federico Cameriere | Horacio Valenzuela |
+| ![Federico Cameriere](https://github.com/fedecame) | ![Horacio Valenzuela](https://github.com/UnderABloodySKy) |
 |--------------------|--------------------|
 |<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/us/fede.jpg" alt="Foto Fede" width="200" height="200"/>|<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/us/h.png" alt="Foto H" width="200" height="200"/> |             |
 | _"No saben lo que me ahorro de acondicionador ahora"_   | _Quiero que mis últimas palabras sean "Puedo ganarle a ese león"_      | 
