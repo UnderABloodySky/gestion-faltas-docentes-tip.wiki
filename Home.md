@@ -147,11 +147,11 @@ FALTA
 
 ##PoC
 
-FALTA DESCRIPCIÓN
+_Simular un login (hardcodearlo), ingresar a una página donde se carga el calendario, se selecciona un rango de fechas, se elige el motivo tipificado con un autocompletado (traer licencias 70a, 70b, etc. del backend, cargarlas por script), una observación y se presiona Aceptar. Debe generarse una falta dentro de la base de datos y debe mostrar un cartel : "Se generó la orden de inasistencia #321882358"con el id._
 
 ##Entrega 1
 
-FALTA DESCRIPCION
+_Coming soom_
 
 ##Entrega 2
 
