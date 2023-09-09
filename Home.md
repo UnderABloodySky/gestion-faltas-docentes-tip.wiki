@@ -76,7 +76,7 @@ Con el presente proyecto nos proponemos darle una solución a esta problemática
 
 # Ciriaqui
 
-![Logo ciriaqui](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/logo.png)
+![Logo ciriaqui](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/logo.png)
 
 Nuestra aplicación fue bautizada como **Ciriaqui**, adquiere su nombre de **Ciri**aco Cutriño, un personaje de la primera parte del siglo XIX, alcalde de Quilmes en 1926, reconocido por, entre otras cosas, la **GRAN** mayoría negativas, por su participación en la Batalla de Caseros donde  jugo un papel definitivo manteniendo la llegada de mensajes al frente, y de **Quil**mes.  
 
