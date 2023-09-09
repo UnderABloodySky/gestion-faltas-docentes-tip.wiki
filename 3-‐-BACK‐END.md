@@ -15,9 +15,9 @@ Persistencia de datos:
 
 ## PASOS A SEGUIR
 
-## Instalación
+### Instalación 🔧
 
-### ### Pre-requisitos 📋
+### Pre-requisitos 📋
 
 _Las *cosas* que necesitas para instalar el software:_
 - git 2.25.1
