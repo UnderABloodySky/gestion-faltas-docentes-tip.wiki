@@ -139,15 +139,6 @@ FALTA
 FALTA
 
 
-## Repositorios:
-
-La app se divide en tres repositorios fundamentales:
-
-- [back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
-- [mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-mobile)
-- [web](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-web)
-
-
 ## AGILE:
 - [backlog](https://trello.com/b/pwjSP0qb/tip-2023-s2-gestion-de-faltas-docentes)
 
@@ -185,11 +176,15 @@ _Si llegamos acá nos recibimos x.X_
 
 ## Comenzando 🚀
 
+## Repositorios:
+
 _Estas instrucciones te permitirán obtener una copia del proyecto en funcionamiento en tu máquina local. Empecemos por clonar los repositorios.
 
-![Enlace al repositorio back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
-![Enlace al repositorio front-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-web)
-![Enlace al repositorio mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-mobile)
+La app se divide en tres repositorios fundamentales:
+
+- [back-end](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back)
+- [web](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-web)
+- [mobile](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-front-mobile)
 
 ```
 git clone https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-url
