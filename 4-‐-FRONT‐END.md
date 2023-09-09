@@ -1,6 +1,10 @@
 # FRONT-END
 
-Como fue mencionado anteriormente, dado el planteamiento del problema, se ha decidido que el front-end web sea desarrollado en ReactJS con TypeScript, nextjs
+Como fue mencionado anteriormente, dado el planteamiento del problema, se ha decidido que el front-end web sea desarrollado con el siguiente stack tecnológico:
+
+    - React JS (con TypeScript) y nextJS como framework de Desarrollo.
+    - SHADCN UI y TaleWind CSS para el diseño y los estilos.
+
 
 ## PASOS A SEGUIR
 
@@ -13,7 +17,6 @@ _Las *cosas* que necesitas para instalar el software:_
 - npm 9.8.1
 - ReactJS 18.2
 - Nextjs 13.4.x
-- Para estilos SHADCN UI y TaleWind CSS
 
 
 ### ###Deploy - En linux
