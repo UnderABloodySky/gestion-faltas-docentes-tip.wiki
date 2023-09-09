@@ -1,6 +1,17 @@
 # BACK-END
 
-Como fue mencionado anteriormente, dado el planteamiento del problema, se  decidio desarrollar el back-end con Kotlin y Spring-boot
+Como fue mencionado anteriormente, dado el planteamiento del problema, se  decidió desarrollar el back-end con el siguiente stack tecnológico:
+
+    - Kotlin como lenguaje de programación.
+    - JPA como herramienta de persistencia
+    - JUNIT para test unitarios
+    - Spring Boot:
+        Como controlador web.
+        Como facilitador del acceso a datos.
+
+Persistencia de datos:
+    Postgress SQL como base de datos principal (y de momento, única)
+
 
 ## PASOS A SEGUIR
 
