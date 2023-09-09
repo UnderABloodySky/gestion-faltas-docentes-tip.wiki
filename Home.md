@@ -170,3 +170,10 @@ git clone https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-url
  
 Mira **Deployment** para conocer como desplegar el proyecto.
 
+
+## Expresiones de Gratitud 🎁
+
+* Comenta a otrxs sobre este proyecto 📢
+* Invita una cerveza 🍺 o un café ☕ a alguien del equipo. 
+* Da las gracias públicamente 🤓. edit: Aunque no vivimos de gracias (?) 
+* Pedir por privado el CBU
