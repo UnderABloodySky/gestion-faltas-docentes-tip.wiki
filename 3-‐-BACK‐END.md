@@ -10,7 +10,7 @@ Como fue mencionado anteriormente, dado el planteamiento del problema, se  decid
         Como facilitador del acceso a datos.
 
 Persistencia de datos:
-    Postgress SQL como base de datos principal (y de momento, única)
+    - Postgress SQL como base de datos principal (y de momento, única)
 
 
 ## PASOS A SEGUIR
