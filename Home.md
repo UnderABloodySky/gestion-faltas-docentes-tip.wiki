@@ -82,10 +82,6 @@ Nuestra aplicación fue bautizada como **Ciriaqui**, adquiere su nombre de **Cir
 
 ![Foto Ciriaco Cutriño](https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/cutri%C3%B1o.jpg)
 
-##Arquitectura
-
-FALTA
-
 
 ## Tecnologías utilizadas
 
