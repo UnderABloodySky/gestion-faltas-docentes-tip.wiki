@@ -1,10 +1,10 @@
 # BACK-END
 
-Como fue mencionado anteriormente, dado el planteamiento del problema, el back-end fue decidido ser desarrolado en Kotlin y Spring-boot
+Como fue mencionado anteriormente, dado el planteamiento del problema, se  decidio desarrollar el back-end con Kotlin y Spring-boot
 
 ## PASOS A SEGUIR
 
-##Instalación
+## Instalación
 
 ### ### Pre-requisitos 📋
 
@@ -16,7 +16,7 @@ _Las *cosas* que necesitas para instalar el software:_
 - PostgreSQL 12.16 
  
 
-### ###Deploy- En linux
+### ###Deploy- En Linux (en Windows estan solxs)
 
 ```
 git clone https://github.com/UnderABloodySky/gestion-faltas-docentes-tip-back
