@@ -110,6 +110,7 @@ Próximamente <img src="https://github.com/UnderABloodySky/gestion-faltas-docent
 
 -**Vistas y esas cosas:**
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/react-native.png" alt="react-native" width="200" height="200"/>
+<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/nextjs.png" alt="nextjs" width="200" height="200"/>
 
 -**Otras tecnologías, deployment (_próximamente_) y bla:**
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/docker.png" alt="docker" width="200" height="200"/>
