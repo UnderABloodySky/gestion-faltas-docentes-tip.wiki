@@ -119,25 +119,6 @@ FALTA
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/docker.png" alt="docker" width="200" height="200"/>
 
 
-### UMLS, casos de uso, MER y otros demonios
-
-FALTA
-
-##UML
-
-FALTA
-
-
-
-##Casos de USO
-FALTA
-
-
-
-##MER
-FALTA
-
-
 ## AGILE:
 - [backlog](https://trello.com/b/pwjSP0qb/tip-2023-s2-gestion-de-faltas-docentes)
 
