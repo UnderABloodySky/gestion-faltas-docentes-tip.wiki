@@ -8,7 +8,7 @@ Como fue mencionado anteriormente, dado el planteamiento del problema, se ha dec
 
 ## PASOS A SEGUIR
 
-## Instalación
+### Instalación 🔧
 
 ### ### Pre-requisitos 📋
 
