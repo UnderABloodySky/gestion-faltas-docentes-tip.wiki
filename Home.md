@@ -113,7 +113,6 @@ FALTA
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/SonarCloud%20Wordmark.png" alt="sonarcloud" width="200" height="200"/>
 
 -**Vistas y esas cosas:**
-<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/tree/main/imgs/react.png" alt="react" width="200" height="200"/>
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/react-native.png" alt="react-native" width="200" height="200"/>
 
 -**Otras tecnologías, deployment (_próximamente_) y bla:**
