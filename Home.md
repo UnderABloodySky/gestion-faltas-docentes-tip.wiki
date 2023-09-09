@@ -109,7 +109,7 @@ FALTA
 
 -**Documentación y buenas prácticas:**
 
-<img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/swagger.png" alt="swagger" width="200" height="200"/>
+Próximamente <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/swagger.png" alt="swagger" width="200" height="200"/>
 <img src="https://github.com/UnderABloodySky/gestion-faltas-docentes-tip/blob/main/imgs/SonarCloud%20Wordmark.png" alt="sonarcloud" width="200" height="200"/>
 
 -**Vistas y esas cosas:**
