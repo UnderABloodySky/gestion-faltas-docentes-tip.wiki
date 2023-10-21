@@ -128,11 +128,29 @@ _Simular un login (hardcodearlo), ingresar a una página donde se carga el calen
 
 ##Entrega 1
 
-_Coming soom_
+Tareas realizadas: Mejora de la Prueba de concepto: 
+
+- El Login ya no es harcodeado
+- Se agregaron excepciones custom para el dominio 
+- Se agrego opciones de actualizar y borrar faltas
+- Se agregaron validaciones tanto en back como en front a la creación y actualización de las faltas
+- Se termino de definir los estilos y aplicarlos al front web
+- Se agrego un avatar del usuario que permite desloguear y ver los datos principales del usuario
+- Se agrego la entidad 'Materia'
+- Se agrego el concepto de búsqueda tanto en el back como en el front 
+- Se agrego barra de búsqueda + filtro custom para buscar faltas por docente o materia
+- Dependencia de calendario grande probada pero sin estilos ni funcionalidad con datos de la app (se tienen que cargar los datos de las faltas)
+- Se agregaron tests para cada una de las capas y una colección de requests para Postman
+- 
 
 ##Entrega 2
 
-_Coming soom_
+- Mejora de la validación de creación de falta en una misma fecha en web
+- Mostrar faltas en el calendario _"grande"_ junto con un componente de detalle de las faltas para ver los datos de las mismas
+- Se agrego navegación por la barra de menu
+- Se agrego en el back la entidad 'Estudiante'
+- Se agrego en el back la entidad 'Enseña' (que relaciona a un - o más - docentes con la materia que imparte/n)
+- Se llevo a cabo un refactor importante en el manejo de errores en el back para que el front pueda mostrar los mensajes que vienen del allí directamente
 
 ##Entrega 3
 
